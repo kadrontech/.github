@@ -50,7 +50,6 @@ Nosso propósito é simplificar operações, conectar ferramentas e transformar 
 | Projeto | Descrição |
 | :--- | :--- |
 | [Kadron Tech](https://github.com/Kaua469/kadron-tech) | Site institucional e presença digital da marca |
-| Kadron Finance | Solução de gestão financeira |
 | Garagem do Frango | Sistema de pedidos e gestão comercial |
 | Kadron Automações | Documentação, fluxos de trabalho e referências de integração |
 
